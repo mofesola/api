@@ -3589,9 +3589,7 @@ type MeshConfig_ExtensionProvider_EnvoyRateLimitProvider struct {
 	// `failClosed`.
 	Timeout *duration.Duration `protobuf:"bytes,3,opt,name=timeout,proto3" json:"timeout,omitempty"`
 	// REQUIRED. The domain sent to the service with every request. The rate limit service
-	// matches its configured limits against it. A proxy's rate limit filter takes a single
-	// domain, so the global rules that apply to one gateway must name providers that have the
-	// same domain. A policy that does not meet this reports the conflict in its status.
+	// matches its configured limits against it.
 	Domain        string `protobuf:"bytes,4,opt,name=domain,proto3" json:"domain,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
